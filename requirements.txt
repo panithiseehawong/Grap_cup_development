@@ -1,0 +1,12 @@
+# Camera frames, image processing, and depth visualization
+opencv-python>=4.13.0.92
+numpy>=2.2.5
+
+# UI wrist camera WebSocket server imports `websockets`
+websockets>=15.0.1
+
+# Windows rosbridge test scripts import `websocket`
+websocket-client>=1.3.3
+
+# YOLO cup detection
+ultralytics>=8.4.21
